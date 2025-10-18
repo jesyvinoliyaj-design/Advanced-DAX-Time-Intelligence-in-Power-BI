@@ -1,0 +1,11 @@
+﻿Month,Year,Department,Category,Budgeted_Amount,Actual_Amount
+Jan,2023,HR,Salaries,50000,48000
+Jan,2023,IT,Software,30000,35000
+Feb,2023,Sales,Marketing,20000,18000
+Feb,2023,HR,Salaries,52000,50000
+Mar,2023,IT,Hardware,25000,27000
+Mar,2023,Sales,Travel,15000,20000
+Jan,2024,HR,Salaries,55000,53000
+Jan,2024,IT,Software,32000,34000
+Feb,2024,Sales,Marketing,22000,21000
+Mar,2024,HR,Salaries,56000,57000

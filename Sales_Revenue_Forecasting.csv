@@ -1,0 +1,11 @@
+﻿OrderID,Date,Total_Sales,Customer_Segment,Category
+1001,10-01-2023,500,Consumer,Electronics
+1002,15-01-2023,700,Corporate,Furniture
+1003,05-02-2023,650,Consumer,Electronics
+1004,01-03-2023,800,Small Business,Office Supplies
+1005,10-04-2023,900,Consumer,Furniture
+1006,22-05-2023,1000,Corporate,Electronics
+1007,10-01-2024,1200,Consumer,Electronics
+1008,05-02-2024,1350,Corporate,Furniture
+1009,12-03-2024,1100,Small Business,Office Supplies
+1010,18-04-2024,1500,Consumer,Electronics

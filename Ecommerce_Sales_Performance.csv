@@ -1,0 +1,11 @@
+﻿OrderID,Order_Date,Customer_ID,Product_Category,Region,Total_Sales
+1001,10-01-2023,C001,Electronics,North,1200
+1002,15-01-2023,C002,Furniture,South,800
+1003,01-02-2023,C003,Electronics,East,1500
+1004,18-02-2023,C004,Clothing,West,700
+1005,05-03-2023,C001,Furniture,North,1000
+1006,12-01-2024,C005,Electronics,South,1800
+1007,02-02-2024,C006,Furniture,East,1100
+1008,09-03-2024,C007,Clothing,North,950
+1009,01-04-2024,C008,Electronics,West,2100
+1010,12-04-2024,C009,Furniture,South,1300
